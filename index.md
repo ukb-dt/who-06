@@ -9,7 +9,7 @@ It *is* a shockingly clean mapping — and you’re right: for **WHO-[India](htt
 
 Here’s the key move:
 
-### ✔️ The aging model you highlighted is *not* about “old people.”
+### ✔️ The [aging](https://ukb-dt.github.io/pfc-01/) model you highlighted is *not* about “old people.”
 
 It’s a general template for **any system operating under reduced bandwidth, reduced inhibition, and noisy filters**.
 
